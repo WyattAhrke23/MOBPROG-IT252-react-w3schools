@@ -1,12 +1,20 @@
 function App() {
+  const name = "Your Name";
+  const items = ["HTML", "CSS", "JavaScript"];
+
   return (
-<div className="App">
-<h1>Hello MOBPROG BSIT252</h1>
-<h2>Happy SOCIT Fest</h2>
-<h2>have a good long weekend and holiday</h2>
-<h3>Yisrael Wyatt C. Castañares</h3>
-</div>
+    <>
+      <h1>Hello, {name}!</h1>
+      <p>2 + 2 = {2 + 2}</p>
+      <ul>
+        {items.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+      <p className="note" style={{ color: "teal" }}>
+        JSX uses className, not class.
+      </p>
+    </>
   );
 }
- 
 export default App;
