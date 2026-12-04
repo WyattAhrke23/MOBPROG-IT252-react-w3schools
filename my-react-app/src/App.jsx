@@ -1,12 +1,18 @@
-function App() {
+import { useState, useEffect } from "react";
+
+function Counter() {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    document.title = `Count: ${count}`;
+  }, [count]);
+
   return (
-<div className="App">
-<h1>Hello MOBPROG BSIT252</h1>
-<h2>Happy SOCIT Fest</h2>
-<h2>have a good long weekend and holiday</h2>
-<h3>Yisrael Wyatt C. Castañares</h3>
-</div>
+    <>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>Click me</button>
+      <button onClick={() => setCount(0)}>Reset</button>
+    </>
   );
 }
- 
-export default App;
+export default Counter;
