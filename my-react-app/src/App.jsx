@@ -1,12 +1,17 @@
+// App.jsx
+import Card from "./Card";
+
 function App() {
   return (
-<div className="App">
-<h1>Hello MOBPROG BSIT252</h1>
-<h2>Happy SOCIT Fest</h2>
-<h2>have a good long weekend and holiday</h2>
-<h3>Yisrael Wyatt C. Castañares</h3>
-</div>
+    <>
+      <Card title="Profile">
+        <p>Name: Your Name</p>
+        <button>Follow</button>
+      </Card>
+      <Card title="About">
+        <p>Anything nested between the tags becomes props.children.</p>
+      </Card>
+    </>
   );
 }
- 
 export default App;
