@@ -7,7 +7,7 @@ const LoggedBadge = withLogger(LegacyBadge, "LegacyBadge");
 export default function Home() {
   return (
     <div className="container">
-      <h1>Hi, I'm Your Name</h1>
+      <h1>Hi, I'm Wyatt</h1>
       <LoggedBadge label="Kudos" />
       <h2>Contact</h2>
       <ContactForm />
